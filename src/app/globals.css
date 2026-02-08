@@ -31,25 +31,25 @@
     --chart-5: 27 87% 67%;
   }
   .dark {
-    --background: 250 25% 10%;
-    --foreground: 250 10% 98%;
-    --card: 250 25% 12%;
-    --card-foreground: 250 10% 98%;
-    --popover: 250 25% 12%;
-    --popover-foreground: 250 10% 98%;
-    --primary: 256 89% 77%;
-    --primary-foreground: 250 25% 10%;
-    --secondary: 269 97% 85%;
-    --secondary-foreground: 250 10% 98%;
-    --muted: 250 20% 20%;
-    --muted-foreground: 250 10% 70%;
-    --accent: 269 97% 20%;
-    --accent-foreground: 269 97% 85%;
+    --background: 240 10% 4%;
+    --foreground: 0 0% 98%;
+    --card: 240 10% 6%;
+    --card-foreground: 0 0% 98%;
+    --popover: 240 10% 6%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 263 90% 80%;
+    --primary-foreground: 240 10% 4%;
+    --secondary: 240 5% 15%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 240 5% 15%;
+    --muted-foreground: 240 5% 65%;
+    --accent: 240 5% 15%;
+    --accent-foreground: 0 0% 98%;
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 0 0% 98%;
-    --border: 250 20% 20%;
-    --input: 250 20% 20%;
-    --ring: 256 89% 77%;
+    --border: 240 5% 15%;
+    --input: 240 5% 15%;
+    --ring: 263 90% 80%;
   }
 }
 
@@ -63,9 +63,18 @@
 }
 
 .glass-card {
-  @apply bg-white/40 dark:bg-black/40 backdrop-blur-md border border-white/20 dark:border-white/10 shadow-xl;
+  @apply bg-white/5 dark:bg-black/20 backdrop-blur-md border border-white/10 dark:border-white/5 shadow-2xl;
 }
 
 .nav-link-underline {
   @apply relative after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-0 after:bg-primary after:transition-all after:duration-300 hover:after:w-full;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.5s ease-out forwards;
 }
