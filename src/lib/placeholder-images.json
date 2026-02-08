@@ -1,3 +1,28 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "member-1",
+      "description": "Team Lead - Aaryan",
+      "imageUrl": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwcm9mZXNzaW9uYWwlMjBtYW58ZW58MHx8fHwxNzcwNDgwMjQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional man"
+    },
+    {
+      "id": "member-2",
+      "description": "ML Engineer - Sarah",
+      "imageUrl": "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwcm9mZXNzaW9uYWwlMjB3b21hbnxlbnwwfHx8fDE3NzA0NjE3MjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional woman"
+    },
+    {
+      "id": "member-3",
+      "description": "UI/UX Designer - Leo",
+      "imageUrl": "https://images.unsplash.com/photo-1632163511537-4dfa5b83ea35?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjcmVhdGl2ZSUyMG1hbnxlbnwwfHx8fDE3NzA1Nzg1NDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "creative man"
+    },
+    {
+      "id": "member-4",
+      "description": "Frontend Developer - Maya",
+      "imageUrl": "https://images.unsplash.com/photo-1691669505981-f2caaca04454?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzbWFydCUyMHdvbWFufGVufDB8fHx8MTc3MDU3ODU0NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smart woman"
+    }
+  ]
 }
